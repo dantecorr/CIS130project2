@@ -1,0 +1,52 @@
+body {
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 25px;
+    background: #f4f4f4;
+}
+
+h1, h2, h3 {
+    font-family:'Times New Roman', Times, serif;
+    color: navy;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 25px;
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+.box {
+    background: white;
+    padding: 20px;
+    border: 3px solid navy;
+}
+
+button {
+    background: navy;
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    font-size: 15px;
+}
+
+button:hover {
+    background: darkred;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+footer {
+    text-align: center;
+    margin-top: 75px;
+    font-size: 15px;
+}
